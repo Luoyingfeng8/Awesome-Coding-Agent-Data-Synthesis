@@ -158,6 +158,7 @@ Distinct versions and major splits (e.g., Lite / Verified / Pro / MultiLang) are
 |---|---|---:|---|
 | **NL2Repo-Pro** | 2026‑11 | 150 | [Paper](https://arxiv.org/abs/2611.38050) · [GitHub](https://github.com/TokenWave-AI/NL2Repo-Pro) · [HF](https://huggingface.co/datasets/Tokenwave-AI/NL2Repo-Pro) |
 | **FrontierCode 2.0** | 2026‑10 | 132 | [Site](https://cognition.com/frontiercode) |
+| **Vals Code Migration v1.1** | 2026‑10 | 130 | [Site](https://www.vals.ai/benchmarks/code-migration-v1-1) · [GitHub samples](https://github.com/vals-ai/code-migration-public) · [HF samples](https://huggingface.co/datasets/vals-ai/code_migration) |
 | **E2E-SWE** | 2026‑09 | 186 | [Paper](https://arxiv.org/abs/2609.38335) · [GitHub](https://github.com/facebookresearch/E2E-SWE) |
 | **FrontierSWE v2** | 2026‑09 | 34 | [GitHub](https://github.com/Proximal-Labs/frontier-swe-v2) · [Site](https://www.frontierswe.com) |
 | **SWE-Bench Pro Verified** | 2026‑09 | 731 | [Paper](https://arxiv.org/abs/2609.08149) · [GitHub](https://github.com/open-compass/AgentCompass) · [HF](https://huggingface.co/datasets/opencompass/SWEBench-Pro-Verified) |
